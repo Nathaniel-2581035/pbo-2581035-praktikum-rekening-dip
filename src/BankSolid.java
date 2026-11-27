@@ -10,7 +10,7 @@ public class BankSolid {
         BisaDitarik[] bisaDitarik = {ani, citra, budi};         // BisaDitarik[] salah = { ani, dewi };
         // error: incompatible types: Deposito cannot be converted to BisaDitarik
 
-        ProsesAkhirBulan proses = new ProsesAkhirBulan();
+        ProsesAkhirBulan proses = new ProsesAkhirBulan(new EmailNotifikasi());
         LaporanBank laporan = new LaporanBank();
 
         laporan.cetakDaftar("========== REKENING AWAL ==========", semua);
