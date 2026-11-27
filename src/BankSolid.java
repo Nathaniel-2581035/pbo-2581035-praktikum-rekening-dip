@@ -10,6 +10,7 @@ public class BankSolid {
         BisaDitarik[] bisaDitarik = {ani, citra, budi};         // BisaDitarik[] salah = { ani, dewi };
         // error: incompatible types: Deposito cannot be converted to BisaDitarik
 
+        // Uji SMS: ganti EmailNotifikasi ke SmsNotifikasi cukup ubah 1 baris ini saja
         ProsesAkhirBulan proses = new ProsesAkhirBulan(new EmailNotifikasi());
         LaporanBank laporan = new LaporanBank();
 
